@@ -1,16 +1,22 @@
-# HTTP_curl
+
+
+
+# HTTP_curl (Assignment 01)
+
+
+## Vikash Kumar , MCA , 20251651102
 
 CampusEats is a campus food-ordering system where students can browse restaurants, view menus, order food, make payments, and track deliveries.
 
 ## Repository Structure
 
 ```text
-campuseats/
+HTTP_curl/
 ├── README.md
 └── docs/
     ├── http-log.md
     ├── network-analysis.md
-    └── campuseats-brief.md
+    └── brief.md
 ```
 
 ## Assignment Tasks
@@ -50,38 +56,10 @@ CampusEats connects students with campus restaurants.
 
 **Users:**
 
-* Students/Customers
-* Restaurants
-* Riders
-* Admin
-
 **Main nouns:**
-
-* Users
-* Addresses
-* Restaurants
-* Menus
-* Prices
-* Carts
-* Orders
-* Transactions
-* Refunds
-* Riders
-* Assignments
-* Message Logs
 
 **Main verbs:**
 
-* Register/Login
-* Browse restaurants
-* View menu
-* Add to cart
-* Place order
-* Make payment
-* Track order
-* Assign rider
-* Deliver order
-* Process refund
 
 ## Documentation
 
@@ -89,4 +67,4 @@ Detailed work is available in the `docs/` folder:
 
 * `http-log.md`
 * `network-analysis.md`
-* `campuseats-brief.md`
+* `brief.md`
